@@ -1,0 +1,11 @@
+version: "3.9"
+services:
+  mysql:
+    image: mysql:8
+    container_name: mysql-no-auth
+    environment:
+      MYSQL_ALLOW_EMPTY_PASSWORD: "yes"
+      MYSQL_DATABASE: "testdb"
+    ports:
+      - "3306:3306"    # classic protocol
+      - "33060:33060"  # X protocol
